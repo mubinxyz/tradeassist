@@ -5,7 +5,7 @@ from fastapi import FastAPI, Request, HTTPException
 from telegram import Update
 from telegram.ext import Application
 import asyncio
-import uvicorn
+# import uvicorn
 
 from config import BOT_TOKEN, PUBLIC_HOST, LOG_LEVEL, ALERT_CHECK_INTERVAL
 from handlers import start, help, price, chart, alert
